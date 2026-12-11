@@ -75,7 +75,4 @@ The draft rating was 4 × 3 = 12. At calibration it moved to 5 because a fairnes
 - Setting owners, due dates and target scores
 - Escalating by threshold, with interim controls and clear decisions requested
 
-## Author
 
-**Augustine Ozor** · AI Governance and GRC
-[LinkedIn](https://www.linkedin.com/in/augustinetettehozor/) · [Portfolio](https://augustineozor.github.io)
